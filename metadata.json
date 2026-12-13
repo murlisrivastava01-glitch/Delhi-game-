@@ -1,0 +1,6 @@
+{
+  "name": "DELHI LIFE",
+  "description": "An open-world 3D Indian city game set across iconic Delhi landmarks including India Gate, Red Fort, Connaught Place, Chandni Chowk, Karol Bagh, and Qutub Minar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
